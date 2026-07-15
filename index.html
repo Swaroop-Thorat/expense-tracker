@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1 class="app-title">Expense Tracker</h1>
+
+        <div class="money">
+            <div class="expense">
+                <div class="enter">
+                    <h2>Credit:</h2>
+                    <input type="number" id="credit" placeholder="0.00">
+                </div>
+                <div class="enter">
+                    <h2>Debit:</h2>
+                    <input type="number" id="debit" placeholder="0.00">
+                </div>
+            </div>
+            <div class="amount">
+                <h2 id="showBal">Balance:</h2>
+                <h1 id="Bal">0.0</h1>
+            </div>
+        </div>
+
+        <div class="reason">
+            <div class="res">
+                <h2>Reason:</h2>
+                <input type="text" id="reason" placeholder="What was this for?">
+            </div>
+            <button id="submit">Enter</button>
+        </div>
+
+        <div class="title">
+            <h2>History</h2>
+            <span class="title-line"></span>
+        </div>
+
+        <ul>
+            <li class="his">
+                <div class="txt">Reason</div>
+                <div class="txt">Amount</div>
+                <div class="txt">Balance</div>
+                <div class="txt">Date</div>
+            </li>
+        </ul>
+        <script src="script.js"></script>
+    </main>
+</body>
+</html>
